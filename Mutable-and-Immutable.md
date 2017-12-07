@@ -43,10 +43,61 @@ In the code given above, It has the huge impact on allocated memory because it w
 We have many methods for modifying the StringBuilder String as below:
 - [Append](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder.append(v=vs.100).aspx) - Appends information to the end of the current StringBuilder.
 - [AppendFormat](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder.appendformat(v=vs.110).aspx) - Replaces a format specifier passed in a string with formatted text.
-- [Insert]() - Inserts a string or object into the specified index of the current StringBuilder.
-- [Remove]() - Removes a specified number of characters from the current StringBuilder.
-- [Replace]() - Replaces a specified character at a specified index.
+- [Insert](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder.insert(v=vs.110).aspx) - Inserts a string or object into the specified index of the current StringBuilder.
+- [Remove](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder.remove(v=vs.110).aspx) - Removes a specified number of characters from the current StringBuilder.
+- [Replace](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder.replace(v=vs.110).aspx) - Replaces a specified character at a specified index.
 
+## Creating an Immutable Class
+
+For creating an immutable class, we have to think about their properties or variables which will never change the value(s) after assigning the first time. So, we are going to follow some simple steps for creating the immutable class in C#.
+
+**Step 1**
+
+Make the variables read-only so we can not modify the variable after assigning the first time. 
+```
+class MyClass  
+{  
+    private readonly string myStr;          
+}
+```
+
+**Step 2**
+
+Use parameterized constructor for assigning the myStr value for the class while creating the object of the class as below
+```
+class MyClass  
+{  
+    private readonly string myStr;  
+  
+    public MyClass(string str)  
+    {  
+        myStr = str;  
+    }  
+} 
+```
+
+**Step 3**
+
+Use properties for getting the variables of the class and remove the setters of the property, use only getters as below. 
+```
+class MyClass  
+{  
+    private readonly string myStr;  
+
+    public MyClass(string str)  
+    {  
+        myStr = str;  
+    }  
+
+    public string GetStr  
+    {  
+        get { return myStr; }  
+    }  
+} 
+```
+In this easy way, we can create the immutable class in C#.
+
+It is purely based on our project requirement which says it is better to use Mutable or Immutable class.
 
 ## References
 1. [Mutable And Immutable Class In C#](http://www.c-sharpcorner.com/article/mutable-and-immutable-class-in-c-sharp/)
