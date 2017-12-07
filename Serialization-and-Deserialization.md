@@ -1,4 +1,17 @@
- 
+## Introduction
+
+## Why Serialization and Deserialization
+
+## How Do We Achieve This
+
+## Let’s First Understand Serialization
+
+## Let’s have look at Deserialization
+
+### XMLString for DeSerialization
+
+## Usage of XmlDocument.LoadXml
+
 ```
 using System;
 using System.Xml;
@@ -32,3 +45,6 @@ public class Sample
 </item>
 */
 ```
+
+## References
+1. [Serialization and Deserialization in ASP.NET with C#](https://www.codeproject.com/Articles/36781/Serialization-and-Deserialization-in-ASP-NET-with)
