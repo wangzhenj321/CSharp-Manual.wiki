@@ -1,4 +1,4 @@
-1. **Displays a message box with specified text**
+#### Displays a message box with specified text
 ```
 MessageBox.Show(
     "Cancel this operation?");
