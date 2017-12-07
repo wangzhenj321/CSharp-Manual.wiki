@@ -4,8 +4,8 @@ Well, neither keyword is present in the language, so the question is somewhat va
 
 So, "parameters" refer to names, and "arguments" refer to values bound to those names. E.g.:
 ```
-void Foo(int x, int y); // x and y are parameters
-Foo(1, 2);              // 1 and 2 are arguments
+void Foo(int x, int y); // x and y are parameters (形参)
+Foo(1, 2);              // 1 and 2 are arguments (实参)
 ```
 
 ## References
