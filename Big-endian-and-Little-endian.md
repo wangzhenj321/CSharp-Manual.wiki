@@ -30,6 +30,7 @@ little-endian  0xcd           0xab            0x34            0x12
 ## 2. 大端小端转换方法
 
 htonl() htons() 从主机字节顺序转换成网络字节顺序
+
 ntohl() ntohs() 从网络字节顺序转换为主机字节顺序
 
 Big-Endian转换成Little-Endian
