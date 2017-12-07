@@ -1,11 +1,11 @@
-#### Displays a message box with specified text
+#### 1. Displays a message box with specified text
 ```
 MessageBox.Show(
     "Cancel this operation?");
 ```
 [[]]
 
-2. **Displays a message box with specified text and caption**
+#### 2. Displays a message box with specified text and caption
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -13,7 +13,7 @@ MessageBox.Show(
 ```
 [[]]
 
-3. **Displays a message box with specified text, caption, and buttons**
+#### 3. Displays a message box with specified text, caption, and buttons
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -23,7 +23,7 @@ MessageBox.Show(
 ```
 [[]]
 
-4. **Displays a message box with specified text, caption, buttons, and icon**
+#### 4. Displays a message box with specified text, caption, buttons, and icon
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -33,7 +33,7 @@ MessageBox.Show(
 ```
 [[]]
 
-5. **Displays a message box with the specified text, caption, buttons, icon, and default button**
+#### 5. Displays a message box with the specified text, caption, buttons, icon, and default button
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -44,7 +44,7 @@ MessageBox.Show(
 ```
 [[]]
 
-6. **Displays a message box with the specified text, caption, buttons, icon, default button, and options**
+#### 6. Displays a message box with the specified text, caption, buttons, icon, default button, and options
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -56,7 +56,7 @@ MessageBox.Show(
 ```
 [[]]
 
-7. **Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button**
+#### 7. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -69,7 +69,7 @@ MessageBox.Show(
 ```
 [[]]
 
-8. **Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file**
+#### 8. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file
 ```
 MessageBox.Show(
     "Cancel this operation?",
@@ -82,7 +82,7 @@ MessageBox.Show(
 ```
 [[]]
 
-9. **Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file and HelpNavigator**
+#### 9. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file and HelpNavigator
 ```
 MessageBox.Show(
     "Cancel this operation?",
