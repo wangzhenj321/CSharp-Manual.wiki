@@ -1,6 +1,7 @@
 ## Question
 I am trying to update the status strip in my Windows Forms application, but nothing is being displayed. Here is my code:
-```
+
+```C#
 private void textBox1_TextChanged(object sender, EventArgs e)
 {
     lines = Regex.Split(textBox1.Text.Trim(), "\r\n");
@@ -20,7 +21,8 @@ Then set the text of the label instead (you need to do a `statusstrip.Refresh` a
 The `Text` property on the `StatusStrip` comes from the StatusStrip inherits `ToolStrip` (which in turn inherits `Control`), but has no visual effect due to the nature of ToolStrips. It can be a bit confusing.
 
 Example:
-```
+
+```C#
 private void textBox1_TextChanged(object sender, EventArgs e)
 {
     //...
