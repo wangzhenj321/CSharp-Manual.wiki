@@ -1,7 +1,7 @@
 ## Question
 Before the `this` keyword is a colon. Can anyone explain what the colon means in this context? I don't believe this is inheritance.
 
-```c#
+```C#
 using System;
 
 namespace LinkedListLibrary
@@ -37,13 +37,13 @@ It (along with the `this` keyword) is instructing the constructor to call anothe
 
 Therefore:
 
-```c#
+```C#
 public ListNode(object dataValue) : this(dataValue, null) {}
 ```
 
 effectively becomes:
 
-```c#
+```C#
 public ListNode(object dataValue)
 {
     data = dataValue;
