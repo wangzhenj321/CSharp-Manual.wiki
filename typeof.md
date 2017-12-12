@@ -1,25 +1,29 @@
 Used to obtain the `System.Type` object for a type. A `typeof` expression takes the following form:
-```
+
+```C#
 System.Type type = typeof(int); 
 ```
 
 ## Remarks
 To obtain the run-time type of an expression, you can use the .NET Framework method `GetType`, as in the following example:
-```
+
+```C#
 int i = 0;  
 System.Type type = i.GetType(); 
 ```
+
 The `typeof` operator cannot be overloaded. 
 
 The `typeof` operator can also be used on open generic types. Types with more than one type parameter must have the appropriate number of commas in the specification. The following example shows how to determine whether the return type of a method is a generic IEnumerable<T>. Assume that method is an instance of a MethodInfo type:
-```
+
+```C#
 string s = method.ReturnType.GetInterface  
     (typeof(System.Collections.Generic.IEnumerable<>).FullName);
 ```
 
 ## Example 1
 
-```
+```C#
 public class ExampleClass
 {
    public int sampleMember;
@@ -67,7 +71,8 @@ public class ExampleClass
 ## Example 2
 
 This sample uses the `GetType` method to determine the type that is used to contain the result of a numeric calculation. This depends on the storage requirements of the resulting number.
-```
+
+```C#
 class GetTypeTest
 {
     static void Main()
