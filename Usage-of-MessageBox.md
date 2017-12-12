@@ -1,40 +1,49 @@
 #### 1. Displays a message box with specified text
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?");
 ```
+
 [[]]
 
 #### 2. Displays a message box with specified text and caption
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input");
 ```
+
 [[]]
 
 #### 3. Displays a message box with specified text, caption, and buttons
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
     MessageBoxButtons.YesNo
     );
 ```
+
 [[]]
 
 #### 4. Displays a message box with specified text, caption, buttons, and icon
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
     MessageBoxButtons.YesNo,
     MessageBoxIcon.Question);
 ```
+
 [[]]
 
 #### 5. Displays a message box with the specified text, caption, buttons, icon, and default button
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
@@ -42,10 +51,12 @@ MessageBox.Show(
     MessageBoxIcon.Question,
     MessageBoxDefaultButton.Button1);
 ```
+
 [[]]
 
 #### 6. Displays a message box with the specified text, caption, buttons, icon, default button, and options
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
@@ -54,10 +65,12 @@ MessageBox.Show(
     MessageBoxDefaultButton.Button1,
     MessageBoxOptions.RightAlign);
 ```
+
 [[]]
 
 #### 7. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
@@ -67,10 +80,12 @@ MessageBox.Show(
     MessageBoxOptions.RightAlign,
     true);
 ```
+
 [[]]
 
 #### 8. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
@@ -80,10 +95,12 @@ MessageBox.Show(
     MessageBoxOptions.RightAlign,
     "mspaint.chm");
 ```
+
 [[]]
 
 #### 9. Displays a message box with the specified text, caption, buttons, icon, default button, options, and Help button, using the specified Help file and HelpNavigator
-```
+
+```C#
 MessageBox.Show(
     "Cancel this operation?",
     "Error Detected in Input",
@@ -94,6 +111,7 @@ MessageBox.Show(
     "mspaint.chm",
     HelpNavigator.Index);
 ```
+
 [[]]
 
 ## References
