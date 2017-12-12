@@ -1,7 +1,8 @@
 #### Field
 
 These are variables declared at the class level.
-```
+
+```C#
 public class SomeClass
 {
   private int someInteger; // This is a field
@@ -13,7 +14,8 @@ public class SomeClass
 #### Property
 
 Often used as accessors to a private field of a class, they can provide get and set methods that wrap some logic around the field manipulation.
-```
+
+```C#
 public class SomeClass
 {
   private StringBuilder stringBuilder;
