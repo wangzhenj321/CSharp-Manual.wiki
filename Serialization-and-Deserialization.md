@@ -176,7 +176,7 @@ protected void DeSerialize(string XmlString)
 
 #### XMLString for DeSerialization
 
-```C#
+```XML
 <?xml version="1.0" encoding="utf-16"?>
 <Category>
       <CateboryID>1</CateboryID>
