@@ -17,7 +17,7 @@ First note that for serialization and deserialization, we need to use **System.X
 
 To understand this, we assume one example of Category and Items. We have two classes. One is Category and another is Items. Category has CategoryID, Category Name and Array of Item. While Item has Item ID, Item Name, Item Price and Item Quantity in Stock.
 
-```
+```C#
 public class Category
 {
     private int _CatID;
@@ -63,7 +63,7 @@ public class Category
 }
 ```
 
-```
+```C#
 public class Item
 {
     private int _ItemID;
@@ -125,7 +125,7 @@ public class Item
 
 In our application, we have serialization function which is called by our click event or whenever this is required. In serialization, we have created one object of Category class and another is Item. Category holds one test category “Phone” and then it creates an array of Item class and stores to Category.Item.
 
-```
+```C#
 private void Serialization()
     {
         Category Cat = new Category();
@@ -159,7 +159,7 @@ Here Ser is the object of **System.Xml.Serialization.XmlSerializer** class. It g
 
 In our application, we have Deserialization function which is called by our click event or whenever this is required. In deserialization, we have created one object of Category class.
 
-```
+```C#
 protected void DeSerialize(string XmlString)
     {
         Category Cat = new Category();
@@ -176,7 +176,7 @@ protected void DeSerialize(string XmlString)
 
 #### XMLString for DeSerialization
 
-```
+```C#
 <?xml version="1.0" encoding="utf-16"?>
 <Category>
       <CateboryID>1</CateboryID>
@@ -220,7 +220,7 @@ In the above code, we are passing one XML string. This will be converted into a 
 
 ## Usage of XmlDocument.LoadXml
 
-```
+```C#
 using System;
 using System.Xml;
 
