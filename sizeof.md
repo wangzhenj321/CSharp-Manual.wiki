@@ -4,7 +4,8 @@ Used to obtain the size in bytes for an unmanaged type. Unmanaged types include 
 - User-defined structs that do not contain any fields or properties that are reference types
 
 The following example shows how to retrieve the size of an `int`:
-```
+
+```C#
 // Constant value 4:  
 int intSize = sizeof(int); 
 ```
