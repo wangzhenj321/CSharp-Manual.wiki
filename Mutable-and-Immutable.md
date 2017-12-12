@@ -12,7 +12,7 @@ So, whenever we are modifying a value of the existing string, i.e., we are creat
 
 **Example**
 
-```
+```C#
 string str = string.Empty;  
   
 for (int i = 0; i < 1000; i++)  
@@ -20,6 +20,7 @@ for (int i = 0; i < 1000; i++)
     str += "Modified ";  
 }  
 ```
+
 In the code given above, string str will update 1000 times inside the loop and every time it will create new instance so all old values will be collected by garbage collector after some time.
 
 It is not a good approach for this solution so, it’s better to go for the mutable type. So in C#, we have StringBuilder which is a mutable type. We have some advantages of immutable classes like immutable objects are simpler to construct, test, and use. immutable objects are always thread-safe and etc.
@@ -30,7 +31,7 @@ StringBuilder is a mutable type, that means we are using the same memory locatio
 
 **Example**
 
-```
+```C#
 StringBuilder strB = new StringBuilder();  
   
 for (int i = 0; i < 10000; i++)  
@@ -38,6 +39,7 @@ for (int i = 0; i < 10000; i++)
     strB.Append("Modified ");  
 } 
 ```
+
 In the code given above, It has the huge impact on allocated memory because it will not create instance each time.
 
 We have many methods for modifying the StringBuilder String as below:
@@ -54,7 +56,8 @@ For creating an immutable class, we have to think about their properties or vari
 **Step 1**
 
 Make the variables read-only so we can not modify the variable after assigning the first time. 
-```
+
+```C#
 class MyClass  
 {  
     private readonly string myStr;          
@@ -64,7 +67,8 @@ class MyClass
 **Step 2**
 
 Use parameterized constructor for assigning the myStr value for the class while creating the object of the class as below
-```
+
+```C#
 class MyClass  
 {  
     private readonly string myStr;  
@@ -79,7 +83,8 @@ class MyClass
 **Step 3**
 
 Use properties for getting the variables of the class and remove the setters of the property, use only getters as below. 
-```
+
+```C#
 class MyClass  
 {  
     private readonly string myStr;  
@@ -95,6 +100,7 @@ class MyClass
     }  
 } 
 ```
+
 In this easy way, we can create the immutable class in C#.
 
 It is purely based on our project requirement which says it is better to use Mutable or Immutable class.
