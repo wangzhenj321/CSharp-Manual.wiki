@@ -1,12 +1,12 @@
 ## Properties
 
-#### CancellationPending
+### CancellationPending
 
 Gets a value indicating whether the application has requested cancellation of a background operation.
 
 ## Methods
 
-#### RunWorkerAsync(Object)
+### RunWorkerAsync(Object)
 
 Starts execution of a background operation.
 
@@ -16,7 +16,7 @@ If your operation requires a parameter, you can provide it as the argument param
 
 If the background operation is already running, calling RunWorkerAsync again will raise an InvalidOperationException.
 
-#### ReportProgress(Int32, Object)
+### ReportProgress(Int32, Object)
 
 Raises the ProgressChanged event.
 
@@ -26,7 +26,7 @@ It is up to you to implement a meaningful way of measuring your background opera
 
 ## Events
 
-#### DoWork
+### DoWork
 
 Occurs when RunWorkerAsync is called.
 
@@ -34,11 +34,11 @@ This event is raised when you call the RunWorkerAsync method. This is where you 
 
 Your code in the DoWork event handler should periodically check the CancellationPending property value and abort the operation if it is true. When this occurs, you can set the Cancel flag of System.ComponentModel.DoWorkEventArgs to true, and the Cancelled flag of System.ComponentModel.RunWorkerCompletedEventArgs in your RunWorkerCompleted event handler will be set to true.
 
-#### ProgressChanged
+### ProgressChanged
 
 Occurs when ReportProgress is called.
 
-#### RunWorkerCompleted
+### RunWorkerCompleted
 
 Occurs when the background operation has completed, has been canceled, or has raised an exception.
 
