@@ -53,3 +53,5 @@ The Cancelled property of System.ComponentModel.RunWorkerCompletedEventArgs indi
 ## References
 
 1. [Walkthrough: Multithreading with the BackgroundWorker Component (C#)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/threading/walkthrough-multithreading-with-the-backgroundworker-component)
+
+2. [BackgroundWorker Class](https://msdn.microsoft.com/en-us/library/system.componentmodel.backgroundworker(v=vs.110).aspx)
