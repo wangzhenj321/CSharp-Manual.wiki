@@ -20,7 +20,7 @@ Before you can disable Preview Mode, you'll need to open your Settings File.
 
 Once you've opened your settings file (your settings file should be located on the right), add the `"workbench.editor.enablePreview"` property, and set it's value to false.
 
-You can learn more about Visual Studio Code's "Preview Mode", here.
+You can learn more about Visual Studio Code's "Preview Mode", [here](https://code.visualstudio.com/docs/getstarted/userinterface#_preview-mode).
 
 ## References
 
