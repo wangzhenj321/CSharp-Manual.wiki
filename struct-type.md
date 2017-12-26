@@ -56,4 +56,6 @@ class TestCoOrdsNoNew
 
 ## References
 
-1. [Using Structs](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-structs)
+1. [Structs](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/structs)
+
+2. [Using Structs](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-structs)
