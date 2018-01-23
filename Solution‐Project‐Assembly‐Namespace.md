@@ -53,12 +53,12 @@ namespace BruceZhang.com.FirstExample
 }
 ```
 
-5、注意在HelloWorld.cs中，有一个Main()方法。这是因为我们建立的是控制台应用程序。在Main()方法中添加如下代码：
+5. 注意在HelloWorld.cs中，有一个Main()方法。这是因为我们建立的是控制台应用程序。在Main()方法中添加如下代码：
 ```c#
 Console.WriteLine("Hello World!");
 Console.Read();
 ```
-6、运行。
+6. 运行。
 
 检查保存项目的路径文件夹FirstExample/bin/debug，已经存在了一个HelloWorld.exe文件。
 
@@ -92,12 +92,12 @@ namespace BruceZhang.com.Printer
 }
 ```
 
-4、编译Printer项目。鼠标右键单击该项目名，在菜单中选择“Build”。成功编译后，找到文件夹Printer/bin/debug，可以发现有文件BruceZhang.com.Printer.dll，这就是最后形成的程序集文件。
-5、关联这两个项目。我们希望是在FirstExample项目中用到Printer项目的Print()方法，前提是需要在FirstExample项目中添加对Printer项目的引用。右键单击FirstExample项目的“Reference”，选择“Add Reference”，在对话框中选择“Project”标签，找到该项目并选中，最后如图所示：
+4. 编译Printer项目。鼠标右键单击该项目名，在菜单中选择“Build”。成功编译后，找到文件夹Printer/bin/debug，可以发现有文件BruceZhang.com.Printer.dll，这就是最后形成的程序集文件。
+5. 关联这两个项目。我们希望是在FirstExample项目中用到Printer项目的Print()方法，前提是需要在FirstExample项目中添加对Printer项目的引用。右键单击FirstExample项目的“Reference”，选择“Add Reference”，在对话框中选择“Project”标签，找到该项目并选中，最后如图所示：
 
 [[/img/Solution‐Project‐Assembly‐Namespace/?.png]]
 
-6、现在就可以在FirstExample项目中使用MessagePrinter了。首先，在命名空间中添加对它的使用（Using），然后再Main()方法中调用它，最后代码如下：
+6. 现在就可以在FirstExample项目中使用MessagePrinter了。首先，在命名空间中添加对它的使用（Using），然后再Main()方法中调用它，最后代码如下：
 
 ```c#
 using System;
@@ -122,7 +122,7 @@ namespace BruceZhang.com.FirstExample
 }
 ```
 
-7、运行。结果与前一个例子一样。
+7. 运行。结果与前一个例子一样。
 
 在这个例子中，解决方案中就包含了两个项目，一个是控制台应用程序，一个是类库。类库提供一些基本的功能，如例子中的Print()方法。我们常常把一些共用的方法，放到类库中。这样其他的应用程序就可以去调用它。例如本例的控制台应用程序。如果新建的Windows应用程序，也需要这个功能，就可以直接引用MessagePrinter的Print()方法，而不必重复去实现。
 
