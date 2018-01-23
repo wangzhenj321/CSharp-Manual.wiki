@@ -22,7 +22,7 @@
 
 ## 实例演练：
 
-###（一）创建控制台应用程序“Hello World!”
+#### 创建控制台应用程序“Hello World!”
 1. 打开Visual Studio.Net，选择“File”菜单的“new”，选择“Project”；
 2. 选择Visual C# Projects中的“Console Application”，在Location中，定位你要保存的项目的路径，而名字则为“FirstExample”。该名字此时既是解决方案的名字，同时也是该项目的名字。
 
@@ -62,7 +62,7 @@ Console.Read();
 
 检查保存项目的路径文件夹FirstExample/bin/debug，已经存在了一个HelloWorld.exe文件。
 
-###（二）为解决方案添加一个新项目
+#### 为解决方案添加一个新项目
 1. 在“File”菜单中，选择“Add Project”，添加“New Project”。在对话框中选择“Class Library”，名字为Printer。至于保存路径，可以放在之前建立的FirstExample文件夹下：
 
 [[/img/Solution‐Project‐Assembly‐Namespace/?.png]]
